@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | E-commerce product page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="style.css">
+
+</head>
+<body>
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+
+<div class="mobile-menu" id="mobileMenu">
+
+  <button class="close-menu" id="closeMenu">
+    <img src="./images/icon-close.svg" alt="">
+  </button>
+
+  <nav>
+    <ul>
+      <li><a href="#">Collections</a></li>
+      <li><a href="#">Men</a></li>
+      <li><a href="#">Women</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+</div>
+
+<div class="lightbox" id="lightbox">
+
+  <button class="close-lightbox" id="closeLightbox">
+    <img src="./images/icon-close.svg" alt="close">
+  </button>
+
+  <button class="lightbox-arrow left" id="prevBtn">
+    <img src="./images/icon-previous.svg" alt="previous">
+  </button>
+
+  <div class="lightbox-content">
+    <img id="lightboxImage"
+         src="./images/image-product-1.jpg"
+         alt="">
+  </div>
+
+  <button class="lightbox-arrow right" id="nextBtn">
+    <img src="./images/icon-next.svg" alt="next">
+  </button>
+
+</div>
+
+<header>
+  <div class="container nav">
+    <div class="nav-left">
+        <button class="menu-btn" id="menuBtn">
+  <img src="./images/icon-menu.svg" alt="menu">
+</button>
+      <img src="./images/logo.svg" alt="logo">
+
+      <nav>
+        <ul class="navbar-links">
+          <li><a href="#">Collections</a></li>
+          <li><a href="#">Men</a></li>
+          <li><a href="#">Women</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="right">
+      <div class="cart-wrapper">
+        <button id="cartBtn">
+          <img src="./images/icon-cart.svg" alt="cart">
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+
+        <div class="cart-box" id="cartBox">
+          <div class="cart-header">Cart</div>
+          <div class="cart-content" id="cartContent">
+            <p>Your cart is empty.</p>
+          </div>
+        </div>
+      </div>
+
+      <img class="avatar" src="./images/image-avatar.png" alt="avatar">
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <main>
+    <section>
+      <div class="main-image">
+        <button class="mobile-arrow prev-mobile" id="mobilePrev">
+  <img src="./images/icon-previous.svg" alt="">
+</button>
+
+<button class="mobile-arrow next-mobile" id="mobileNext">
+  <img src="./images/icon-next.svg" alt="">
+</button>
+        <img id="mainImage" src="./images/image-product-1.jpg" alt="product">
+      </div>
+
+      <div class="thumbs">
+        <div class="thumb active" data-id="1">
+          <img src="./images/image-product-1-thumbnail.jpg" alt="thumb1">
+        </div>
+
+        <div class="thumb" data-id="2">
+          <img src="./images/image-product-2-thumbnail.jpg" alt="thumb2">
+        </div>
+
+        <div class="thumb" data-id="3">
+          <img src="./images/image-product-3-thumbnail.jpg" alt="thumb3">
+        </div>
+
+        <div class="thumb" data-id="4">
+          <img src="./images/image-product-4-thumbnail.jpg" alt="thumb4">
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <p class="company">Sneaker Company</p>
+
+      <h1>Fall Limited Edition Sneakers</h1>
+
+      <p class="desc">
+        These low-profile sneakers are your perfect casual wear companion.
+        Featuring a durable rubber outer sole.
+      </p>
+
+      <div class="price">
+        <strong>$125.00</strong>
+        <span class="discount">50%</span>
+      </div>
+      <p class="old-price">$250.00</p>
+
+      <div class="controls">
+        <div class="quantity">
+          <button id="minusBtn">
+            <img src="./images/icon-minus.svg" alt="minus">
+          </button>
+
+          <span id="qty">0</span>
+
+          <button id="plusBtn">
+            <img src="./images/icon-plus.svg" alt="plus">
+          </button>
+        </div>
+
+        <button class="add-btn" id="addBtn">
+          <img src="./images/icon-cart.svg" alt="cart">
+          Add to cart
+        </button>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
